@@ -1,0 +1,68 @@
+body {
+  height: 96vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url(./src/img/fondo.gif);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-size: 18px;
+}
+
+.app {
+  padding: 10px;
+  width: 50vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  background-color: rgba(255, 255, 255, 0.37);
+  border: 2px solid rgba(226, 226, 226, 0.329);
+  border-radius: 20px;
+}
+h1 {
+  color: rgb(241, 199, 11);
+  font-size: 1rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 100;
+  background-color: brown;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+input {
+  text-align: center;
+  padding: 7px;
+  background-color: rgba(240, 217, 87, 0.692);
+  border-radius: 20px;
+}
+
+button {
+  border: none;
+  margin: 10px;
+  border-radius: 10px;
+  padding: 10px;
+  color: aliceblue;
+  background-color: brown;
+}
+
+#resultado {
+  margin: 10px;
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(240, 217, 87, 0.692);
+  border-radius: 20px;
+}
+#btnReiniciar {
+  text-align: center;
+}
+
+#historial {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(240, 217, 87, 0.692);
+  border-radius: 20px;
+}

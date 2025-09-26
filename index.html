@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simulador de Batalla Pokémon</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <img src="./src/img/pokemonLogo-removebg-preview.png" alt="" />
+
+      <!--  ingreso del nombre -->
+      <section id="inicio">
+        <h2>¡Bienvenido Maestro Pokémon!</h2>
+        <input
+          type="text"
+          id="nombreEntrenador"
+          placeholder="Ingresa tu nombre"
+        />
+        <button id="btnNombre">Comenzar</button>
+      </section>
+
+      <!-- seccion de la batalla -->
+      <section id="batalla" class="oculto">
+        <h1 id="saludo"></h1>
+        <p>Elige tu Pokémon:</p>
+        <div id="pokemones"></div>
+        <div id="resultado"></div>
+        <button id="btnReiniciar" class="oculto">Volver a jugar</button>
+      </section>
+
+      <!-- datos o historial -->
+      <section id="historial" class="oculto">
+        <h2>Historial de las ultimas 5 batallas</h2>
+        <ul id="listaHistorial"></ul>
+      </section>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
